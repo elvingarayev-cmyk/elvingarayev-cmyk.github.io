@@ -1,0 +1,339 @@
+[
+  {
+    "id": "ascent",
+    "title": "Ruggedized tracking module V2",
+    "org": "Ascent Integrated Tech / 2024",
+    "cat": "Professional",
+    "role": "Lead Mechanical Engineer",
+    "metrics": [
+      [
+        "500°F",
+        "External exposure target"
+      ],
+      [
+        "20+ min",
+        "Reported endurance"
+      ],
+      [
+        "<3 months",
+        "Development duration"
+      ],
+      [
+        "100",
+        "Module build scope"
+      ]
+    ],
+    "intro": "I led the mechanical development of a sealed smartphone-based tracking module for first responders, balancing high-temperature exposure, user access and charging requirements.",
+    "challenge": "The enclosure had to withstand 500°F for at least 20 minutes while addressing the phone’s much lower operating temperature limit. Charging and Action button access needed to remain available without compromising the sealed enclosure.",
+    "approach": "I evaluated high-temperature materials and selected 30% glass-fiber-reinforced PEEK. I designed the enclosure, silicone gasket and sealed plunger, collaborated with electrical engineering on the contact-pad PCB, and developed a magnetic charging interface. I used rapid prototypes and thermal testing to refine the design.",
+    "result": "The enclosure reportedly exceeded 20 minutes of exposure at 500°F. Development took less than three months. My responsibilities covered design, procurement, build and assembly for a 100-module scope.",
+    "tools": "Fusion • SolidWorks • Thermal testing • 3D printing",
+    "imgs": [
+      "ascent-1.jpg",
+      "ascent-2.jpg",
+      "ascent-3.jpg",
+      "ascent-4.jpg",
+      "ascent-5.jpg",
+      "ascent-6.jpg",
+      "ascent-7.jpg",
+      "ascent-8.jpg"
+    ],
+    "caps": [
+      "Module integrated with first responder equipment",
+      "Laboratory thermal test and data acquisition",
+      "Instrumented enclosure interior",
+      "External charging contact pads",
+      "Charging-interface PCB",
+      "Multi-module storage / docking case",
+      "Assembled enclosure",
+      "Prototype docking fixture"
+    ],
+    "note": "Reported exposure result; internal phone temperature, continuous operation, formal certification and completed unit count are not established."
+  },
+  {
+    "id": "light",
+    "title": "Precision light engine redesign",
+    "org": "Azul 3D / 2023",
+    "cat": "Professional",
+    "role": "Hardware Engineer",
+    "metrics": [
+      [
+        "10×",
+        "Adjustment range increase"
+      ],
+      [
+        "70",
+        "Units procured and built"
+      ],
+      [
+        "6 months",
+        "Project duration"
+      ],
+      [
+        "70 µm",
+        "Alignment resolution target"
+      ]
+    ],
+    "intro": "I redesigned the projector alignment light engine for the Ocean Printer, taking a reliability problem through mechanical redesign, calibration and production.",
+    "challenge": "The existing mechanism was expensive, prone to breakage and had limited adjustment travel. The projector cooling system was insufficient. The target was six-degree-of-freedom alignment at 70-micron resolution.",
+    "approach": "I optimized the mechanism for manufacturing and assembly, added springs to stabilize movement, designed a calibration rig to verify adjustment behavior, and worked with an outside supplier on a custom heat sink with integrated fan.",
+    "result": "I increased adjustment range tenfold and achieved a reliable mechanism. Seventy light engines were procured and built within the six-month project schedule.",
+    "tools": "Autodesk Inventor • Python • CNC fabrication",
+    "imgs": [
+      "light-5.jpg",
+      "light-3.jpg",
+      "light-4.jpg",
+      "light-6.jpg"
+    ],
+    "caps": [
+      "Batch of light engine assemblies",
+      "Redesigned electromechanical assembly",
+      "Calibration and verification rig",
+      "Light engines integrated into printer"
+    ],
+    "note": "70 µm is the design target; no measured resolution or quantified thermal improvement supplied."
+  },
+  {
+    "id": "zarm",
+    "title": "Ocean Printer Z-axis assembly",
+    "org": "Azul 3D / 2023",
+    "cat": "Professional",
+    "role": "Hardware Engineer",
+    "metrics": [
+      [
+        "70 µm",
+        "Motion resolution requirement"
+      ],
+      [
+        "50 µm",
+        "Maximum deflection requirement"
+      ],
+      [
+        "Dual",
+        "Ball screw actuation"
+      ],
+      [
+        "6 months",
+        "On-time delivery"
+      ]
+    ],
+    "intro": "I designed a precision Z-axis assembly to support a heavy build plate in a large-format additive manufacturing system.",
+    "challenge": "The Z-arm needed accurate vertical movement at 70-micron resolution while limiting structural deflection to 50 microns under the build plate load.",
+    "approach": "I developed a dual-actuated linear ball screw system, calculated loads on screws and carriages, selected motion components with a supplier, and used FEA and topology optimization to balance stiffness and weight. I coordinated manufacturing and assembled the system.",
+    "result": "The system met the stated requirements and was delivered on schedule in six months.",
+    "tools": "Autodesk Inventor • Python • FEA",
+    "imgs": [
+      "z-arm.jpg"
+    ],
+    "caps": [
+      "Topology-optimized connecting arm and dual vertical actuation integrated into the Ocean Printer"
+    ],
+    "note": "Requirements were reported met; measured deflection and load data were not supplied."
+  },
+  {
+    "id": "stow",
+    "title": "Stowable step assembly",
+    "org": "Purdue University / 2019 onward",
+    "cat": "Innovation",
+    "role": "Co-inventor / team member",
+    "metrics": [
+      [
+        "70%+",
+        "Reported main-body material savings"
+      ],
+      [
+        "3.087",
+        "Reported safety factor"
+      ],
+      [
+        "<30 sec",
+        "Installation time"
+      ]
+    ],
+    "intro": "I worked with a team to develop a compact step that hooks onto existing lofted-bed rails and folds away when not in use.",
+    "challenge": "Students needed a convenient means of accessing lofted beds without sacrificing usable space. The design targeted a 300 lb user load, friction above 0.3 and rapid installation.",
+    "approach": "Our team developed a two-position mechanism, evaluated existing products, optimized the main body by hollowing material and extending the support arm, and reviewed FEA at the target load. We worked with Purdue’s commercialization office on intellectual property.",
+    "result": "The team reported over 70% main-body material savings, a safety factor of 3.087 and installation under 30 seconds. The invention is associated with patent publication US20210040795A1.",
+    "tools": "Mechanical design • CAD • FEA • Product development",
+    "imgs": [
+      "stow-concept.jpg",
+      "stow-redesign.jpg",
+      "stow-analysis.jpg"
+    ],
+    "caps": [
+      "Two-position step concept",
+      "Main-body material optimization",
+      "Structural analysis at 300 lb design load"
+    ],
+    "note": "Team results; cost target was unresolved. Patent grant status and individual design contributions require confirmation."
+  },
+  {
+    "id": "linemerge",
+    "title": "LineMerge: automated fastener feeding",
+    "org": "Purdue / ATF-sponsored senior design / 2021",
+    "cat": "Innovation",
+    "role": "Sponsor liaison / buyer",
+    "metrics": [
+      [
+        "900",
+        "Parts/min combined bin capacity"
+      ],
+      [
+        "3",
+        "Production lines"
+      ],
+      [
+        "$672K",
+        "Projected annual savings"
+      ]
+    ],
+    "intro": "I served as sponsor liaison and buyer on a six-person team developing a proof-of-concept feeding system to increase utilization of an industrial fastener sorting machine.",
+    "challenge": "A sorting machine could process more than three times the output of a single line. The system needed to feed three lines while maintaining lot traceability and avoiding mixing within the design scope.",
+    "approach": "Our team fabricated three controlled bins, integrated load cells and proximity sensors, and validated release and counting behavior. We evaluated mechanical loads and revised the bin actuation design. My documented role was sponsor liaison and procurement.",
+    "result": "Validation indicated up to 300 parts/min per bin, or 900 parts/min combined capacity. The business case projected $672,000 annual savings; final factory implementation was outside the project scope.",
+    "tools": "Mechanical CAD • FEA • Sensors • Procurement • Validation",
+    "imgs": [
+      "linemerge-system.jpg",
+      "linemerge-bin.jpg"
+    ],
+    "caps": [
+      "Complete prototype system CAD (final design report)",
+      "Feeding bin assembly concept"
+    ],
+    "note": "Team proof of concept; savings are projected, not realized. Combined capacity is not a demonstrated production-line throughput."
+  },
+  {
+    "id": "fork",
+    "title": "Biodegradable fork optimization",
+    "org": "Consumer product design study",
+    "cat": "Analysis",
+    "role": "Mechanical design and analysis",
+    "metrics": [
+      [
+        "1.5 mm",
+        "Thickness constraint"
+      ],
+      [
+        "20 N",
+        "Estimated baseline tine capacity"
+      ],
+      [
+        "50 N",
+        "Cutting load target"
+      ]
+    ],
+    "intro": "I evaluated and modified a fork design for a transition to a lower-strength biodegradable resin while preserving the existing form factor.",
+    "challenge": "The new material required reinforcement without changing packaging compatibility or exceeding the 1.5 mm maximum thickness. Target loads were 10–20 N for piercing and 50 N for cutting.",
+    "approach": "I characterized the resin, simplified tine geometry into a cantilever model, compared hand calculations with FEA, and added reinforcement ribs at high-stress regions. Following testing, I added support near the handle and throat.",
+    "result": "Initial testing was reported mostly favorable, but recurring handle failures in 45-degree testing prompted another design iteration. Final numerical performance was not documented.",
+    "tools": "CAD • Material analysis • Hand calculations • FEA",
+    "imgs": [
+      "fork-design.jpg",
+      "fork-fea.jpg",
+      "fork-tine.jpg"
+    ],
+    "caps": [
+      "Design iteration comparison",
+      "Baseline simulation study",
+      "Simplified tine geometry"
+    ],
+    "note": "Final performance and moldability remain unconfirmed."
+  },
+  {
+    "id": "stage",
+    "title": "Precision linear stage & ball screw FEA",
+    "org": "Johns Hopkins University / EN.535.627.82 / 2025",
+    "cat": "Analysis",
+    "role": "Graduate midterm project",
+    "metrics": [
+      [
+        "CAD",
+        "Detailed assembly"
+      ],
+      [
+        "FEA",
+        "Exploratory axial loading"
+      ]
+    ],
+    "intro": "I modeled a precision linear stage including recirculating bearings, ball screw, linear guideways and motor coupling to explore component mechanics.",
+    "challenge": "The goal was to compare simulation with published manufacturer data, but contact constraints and computing limitations prevented a directly comparable full-system model.",
+    "approach": "I modeled internal components, investigated alternative constraints and simplified the assembly to focus on the ball screw. I examined stress concentration and displacement patterns under static axial loading.",
+    "result": "The study provided qualitative insight into load paths and identified improvements to boundary conditions, bearing representation and mesh refinement. Quantitative validation was not achieved.",
+    "tools": "Detailed CAD • Static FEA • Contact modeling",
+    "imgs": [
+      "stage.jpg",
+      "stage-detail.jpg",
+      "stage-screw.jpg"
+    ],
+    "caps": [
+      "Complete linear stage CAD model",
+      "Motor coupling and support assembly",
+      "Isolated recirculating ball screw geometry"
+    ],
+    "note": "Applied-load units and stress magnitudes require review; numerical contours are intentionally excluded."
+  },
+  {
+    "id": "management",
+    "title": "PickPOCIT: engineering program management",
+    "org": "Johns Hopkins University / EN.595.660.82 / Fall 2025",
+    "cat": "Management",
+    "role": "Finance / team member",
+    "metrics": [
+      [
+        "$9M",
+        "Simulated contract"
+      ],
+      [
+        "$5.4M",
+        "Baseline direct costs"
+      ],
+      [
+        "0.925",
+        "Reported SPI"
+      ],
+      [
+        "0.99",
+        "Reported CPI"
+      ]
+    ],
+    "intro": "I participated in a graduate project-management simulation in the finance role, planning an automated inventory picking, packaging and delivery system.",
+    "challenge": "The simulated fixed-price program had a 12-month contract and a two-week supplier delay that threatened system integration.",
+    "approach": "Our team developed a work breakdown structure, milestone schedule, resource plan, earned-value reporting and risk assessments. The mitigation plan reallocated $50,000 from contingency reserves to accelerate training.",
+    "result": "At the simulated five-month review, the team reported SPI 0.925 and CPI 0.99, with a schedule recovery plan. Final completion and award fee were projections, not actual commercial outcomes.",
+    "tools": "Budget planning • EVM • Critical path • Risk management",
+    "imgs": [
+      "pm-schedule.jpg",
+      "pm-delay.jpg"
+    ],
+    "caps": [
+      "Overall project schedule (course simulation)",
+      "Supplier delay schedule analysis"
+    ],
+    "note": "Academic simulation, not an actual contract. Individual ownership of specific financial deliverables and EAC reconciliation remain to be confirmed."
+  },
+  {
+    "id": "research",
+    "title": "Computational fracture mechanics research",
+    "org": "Purdue University / Undergraduate research",
+    "cat": "Analysis",
+    "role": "Undergraduate researcher",
+    "metrics": [
+      [
+        "FEA",
+        "Computational research"
+      ],
+      [
+        "Phase-field",
+        "Fracture modeling approach"
+      ]
+    ],
+    "intro": "I investigated computational approaches to material fracture and the influence of initial defects on fracture behavior.",
+    "challenge": "The research sought to represent experimentally observed fracture phenomena using a numerical model.",
+    "approach": "I explored phase-field fracture modeling and interpreted simulation outputs across comparative cases, considering the trade-off between modeling flexibility and mesh requirements.",
+    "result": "The project developed experience in numerical mechanics, scientific interpretation and communicating simulation limitations.",
+    "tools": "Computational mechanics • Numerical simulation • Research",
+    "imgs": [],
+    "caps": [],
+    "note": "High-level research summary only; no claim of experimentally validated performance."
+  }
+]
